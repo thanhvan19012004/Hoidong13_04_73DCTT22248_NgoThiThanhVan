@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>btn_NhapCVmaytinh</name>
+   <tag></tag>
+   <elementGuidId>35f76447-2f62-42b2-a8f9-854d2e3e0995</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>button.btn.bg-white.rounded-pill.mt-2.border-primary.font-weight-bold.w-100.option-0-2-19</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[@type='file']&#xd;
+</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot; Từ máy tính&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>592c4ada-855e-42dc-a2d7-d650dc18ba7b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn bg-white rounded-pill mt-2 border-primary font-weight-bold w-100 option-0-2-19</value>
+      <webElementGuid>ea504ac0-cf4a-4c13-b592-fd317f39ad64</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>8c531e27-3454-48a2-b7ee-a6d310a7ec2d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Từ máy tính</value>
+      <webElementGuid>3aea447b-7de4-4fdb-ad7b-52235676e15e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;applyModal&quot;)/div[@class=&quot;modal-dialog modal-dialog-scrollable modal-dialog-centered&quot;]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body p-lg-4&quot;]/form[1]/div[@class=&quot;mt-5&quot;]/div[@class=&quot;px-4 py-3 rounded&quot;]/button[@class=&quot;btn bg-white rounded-pill mt-2 border-primary font-weight-bold w-100 option-0-2-19&quot;]</value>
+      <webElementGuid>928bb3e2-3756-4b53-8583-dee86ba107c9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//button[@type='button'])[28]</value>
+      <webElementGuid>7628fa19-e5d5-42b8-8366-f47d60f75444</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='applyModal']/div/div/div[2]/form/div[2]/div[2]/button</value>
+      <webElementGuid>c06df1b3-f2ec-403f-80f3-e319c4cc8665</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tạo hồ sơ xin việc mới'])[1]/following::button[1]</value>
+      <webElementGuid>568251a2-5126-4c55-a03f-5ed0ad2dc209</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Từ CareerLink'])[1]/following::button[1]</value>
+      <webElementGuid>2f4181a3-5597-48aa-ba73-0742a3591719</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Từ VietCV'])[1]/preceding::button[1]</value>
+      <webElementGuid>a0eb0d3e-0310-4f26-b466-db1a958c8d59</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Yêu cầu phải có CV'])[1]/preceding::button[2]</value>
+      <webElementGuid>014c68d6-5a5a-4aee-b528-50a5389e88ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Từ máy tính']/parent::*</value>
+      <webElementGuid>3b49cecc-1cbe-44f5-b19e-dae2e9e5614e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/button</value>
+      <webElementGuid>7ad46577-e504-4e38-bbf3-997e0f8eebb2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'Từ máy tính' or . = 'Từ máy tính')]</value>
+      <webElementGuid>7ee10f0b-9596-45c8-b42d-f70bf2d3a1fd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

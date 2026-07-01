@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_Khongsudung</name>
+   <tag></tag>
+   <elementGuidId>72dbc6c9-1178-42b7-be19-059807e9b9b3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>li.dropdown-item.rounded.d-flex.align-items-center.p-2.px-3.mb-1.active</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='applyModal']/div/div/div[2]/form/div[4]/ul/li</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>li >> internal:has-text=&quot;Không sử dụng&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>1c87d45f-5966-4e38-a080-c34e8450697d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>dropdown-item rounded d-flex align-items-center p-2 px-3 mb-1 active</value>
+      <webElementGuid>aefc922b-3079-440e-b9e1-598adbedbc19</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Không sử dụng</value>
+      <webElementGuid>927cffde-8461-4ab3-9d5c-cb6c14a1f19b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;applyModal&quot;)/div[@class=&quot;modal-dialog modal-dialog-scrollable modal-dialog-centered&quot;]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body p-lg-4&quot;]/form[1]/div[@class=&quot;dropdown mt-2 show&quot;]/ul[@class=&quot;dropdown-menu p-2 w-100 shadow show&quot;]/li[@class=&quot;dropdown-item rounded d-flex align-items-center p-2 px-3 mb-1 active&quot;]</value>
+      <webElementGuid>abf0b7d6-f952-4e67-ba5f-19cb7817e993</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='applyModal']/div/div/div[2]/form/div[4]/ul/li</value>
+      <webElementGuid>03c401b2-d8f2-4313-998d-c79cb342963d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Không sử dụng'])[1]/following::li[1]</value>
+      <webElementGuid>09a1878d-e755-4186-90c1-3acb77f02c4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(Không bắt buộc)'])[1]/following::li[1]</value>
+      <webElementGuid>c0a971f2-15fd-4ce5-825e-cc0c58e6506a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tạo thư mới'])[1]/preceding::li[3]</value>
+      <webElementGuid>3f279dbb-fce2-4967-b84f-55b2a5e1d3ec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form/div[4]/ul/li</value>
+      <webElementGuid>1a089cfd-5720-48bc-9728-7d5bbe658528</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'Không sử dụng' or . = 'Không sử dụng')]</value>
+      <webElementGuid>f699700a-d8ec-4490-be9c-b451151d0a6d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

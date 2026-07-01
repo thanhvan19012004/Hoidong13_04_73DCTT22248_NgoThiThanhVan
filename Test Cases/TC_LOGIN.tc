@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Kiểm thử chức năng Đăng nhập Website CareerLink</description>
+   <name>TC_LOGIN</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>476f044f-1866-47ae-9e24-5c58b3811224</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3c0845a9-19e6-4052-ad75-13a1aac90f96</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>89ffda97-cee0-4898-a262-30c2f7c31315</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>'vanthanhhoang19012004@gmail.com'</defaultValue>
+      <description></description>
+      <id>3c0845a9-19e6-4052-ad75-13a1aac90f96</id>
+      <masked>false</masked>
+      <name>account</name>
+   </variable>
+   <variable>
+      <defaultValue>'19012004vv!'</defaultValue>
+      <description></description>
+      <id>89ffda97-cee0-4898-a262-30c2f7c31315</id>
+      <masked>false</masked>
+      <name>password</name>
+   </variable>
+</TestCaseEntity>
